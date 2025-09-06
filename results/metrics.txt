@@ -1,0 +1,4 @@
+Final Loss: 3.3396656817785697e-07
+Epochs: 5000
+Optimizer: Adam (lr=0.01)
+Model: 2 hidden layers (64 neurons each, ReLU)
